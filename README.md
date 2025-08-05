@@ -59,7 +59,7 @@
 
   <div class="section">
     <h2>Education</h2>
-    <p>B.Sc. in Agriculture – [Your University Name]</p>
+    <p>B.Sc. in Agriculture – [svu]</p>
   </div>
 
   <div class="section">
